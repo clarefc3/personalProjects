@@ -2,9 +2,25 @@ Heart-disease-analysis
 
 Dataset: UCI Heart Disease Dataset 
 What it is: classic clinical dataset 
-What it includes: 
-   - age 
-   - cholesterol 
-   - resting BP 
-   - chest pain type 
-   - heart disease presence 
+Description of each column title: 
+   - unique id (1 - 920)
+   - age (28 - 77)
+   - sex (Male, Female)
+   - datatset (Cleveland, Hungary, VA Long Beach, Switzerland)
+   - cp (asymptomatic, non-anginal, atypical angina, typical angina) 
+   - trestbps (0 - 100) 
+   - chol (0 - 603)
+   - fbs (TRUE, FALSE)
+   - restecg (normal, lv hypertrophy, st-t abnormality) 
+   - thalch (60 - 202)
+   - exang (TRUE, FALSE)
+   - oldpeak (-2.6 - 6.2)
+   - slope (flat, upsloping, downsloping)
+   - ca (0 - 3)
+   - thal (normal, reversable defect, fixed defect)
+   - num: (0 - 4) 
+      0 = no heart disease (1, 2, 3, 4 = presence of heart disease)
+      1 = mild heart disease
+      2 = moderate heart disease
+      3 = severe heart disease
+      4 = very severe heart disease

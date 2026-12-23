@@ -6,4 +6,4 @@ Clare Calandra
 # Date: 
 Winter 2027 (12/22/27 - ) (minus Holiday! + work hours) 
 # Purpose: 
-Applying Python to Data Science & Statistics 
+Learn how to apply my programming skills in Python to Data Science & Statistics by using real clinical datasets to predict heart disease risk from a given dataset. 
