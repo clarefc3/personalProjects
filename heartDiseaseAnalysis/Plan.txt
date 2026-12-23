@@ -1,0 +1,10 @@
+Heart-disease-analysis 
+
+Dataset: UCI Heart Disease Dataset 
+What it is: classic clinical dataset 
+What it includes: 
+   - age 
+   - cholesterol 
+   - resting BP 
+   - chest pain type 
+   - heart disease presence 
